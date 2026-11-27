@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://__SITE_DOMAIN__/sitemap.xml
+Sitemap: https://omar-osama-ali.github.io/ElSayed-Ellakka/sitemap.xml

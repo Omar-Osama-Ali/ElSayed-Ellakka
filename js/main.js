@@ -48,7 +48,7 @@
   /* Active nav (scroll-spy) */
   var links = $$('#menu a'), map = {};
   links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
-  var alias = { career: 'experience' };
+  var alias = { who: 'about' };
   if ('IntersectionObserver' in window) {
     var spy = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
@@ -68,6 +68,46 @@
       item.setAttribute('data-open', open); b.setAttribute('aria-expanded', open);
     });
   });
+
+  $$('[data-open-svc]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var t = document.getElementById(a.getAttribute('data-open-svc'));
+      if (!t) return; var item = t.parentElement;
+      item.setAttribute('data-open', 'true'); $('button', item).setAttribute('aria-expanded', 'true');
+    });
+  });
+
+  /* Inquiry form: validates, then opens WhatsApp with the composed message (no server, nothing stored) */
+  var form = $('#inq');
+  if (form) {
+    var fields = { name: ['#f-name', '#e-name', 'Please enter your full name.'], email: ['#f-mail', '#e-mail', 'Please enter a valid business email.'], type: ['#f-type', '#e-type', 'Please choose an inquiry type.'], msg: ['#f-msg', '#e-msg', 'Please write a short message.'] };
+    function check() {
+      var ok = true, first = null;
+      Object.keys(fields).forEach(function (k) {
+        var el = $(fields[k][0]), er = $(fields[k][1]), v = el.value.trim(), bad = !v || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+        el.setAttribute('aria-invalid', bad); el.setAttribute('aria-describedby', fields[k][1].slice(1));
+        er.textContent = bad ? fields[k][2] : '';
+        if (bad) { ok = false; if (!first) first = el; }
+      });
+      if (first) first.focus();
+      return ok;
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var out = $('#inq-ok'); out.textContent = '';
+      if (!check()) return;
+      var g = function (id) { return $(id).value.trim(); };
+      var lines = ['Hello Major General Elsayed Ellakka,', '', 'Inquiry type: ' + g('#f-type'), 'Name: ' + g('#f-name')];
+      if (g('#f-org')) lines.push('Organization: ' + g('#f-org'));
+      lines.push('Email: ' + g('#f-mail'));
+      if (g('#f-country')) lines.push('Country: ' + g('#f-country'));
+      lines.push('', g('#f-msg'));
+      var url = 'https://wa.me/201001465703?text=' + encodeURIComponent(lines.join('\n'));
+      var w = window.open(url, '_blank', 'noopener');
+      out.textContent = w ? 'WhatsApp opened with your inquiry. Press send there to deliver it.' : 'Your browser blocked the new tab. Use the WhatsApp button above instead.';
+      if (w) form.reset();
+    });
+  }
 
   /* Regions accordion + map sync */
   var regions = $$('#regions > li'), pins = $$('#pins .pin');
@@ -103,7 +143,7 @@
 
   /* Gallery + lightbox */
   var items = (window.GALLERY || []).slice(), shown = items, idx = 0, lastFocus = null;
-  var grid = $('#grid'), empty = $('#empty'), filters = $('#filters');
+  var grid = $('#grid'), filters = $('#filters');
   function renderGrid() {
     grid.innerHTML = '';
     shown.forEach(function (it, i) {
@@ -117,7 +157,7 @@
     });
   }
   if (items.length) {
-    empty.hidden = true;
+    $('#gallery').hidden = false; $$('[data-gallery]').forEach(function (n) { n.hidden = false; });
     var cats = ['All'];
     items.forEach(function (it) { if (it.category && cats.indexOf(it.category) < 0) cats.push(it.category); });
     if (cats.length > 2) {
