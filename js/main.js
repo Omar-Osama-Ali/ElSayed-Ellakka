@@ -33,17 +33,21 @@
   $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
 
-  /* Scroll progress, back-to-top */
-  var bar = $('#progress'), top = $('#top'), ticking = false;
+  /* Back-to-top */
+  var top = $('#top'), ticking = false;
   function onScroll() {
-    var h = document.documentElement.scrollHeight - innerHeight;
-    bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(scrollY / h, 1) : 0) + ')';
     top.classList.toggle('show', scrollY > 900);
     ticking = false;
   }
   addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
   top.addEventListener('click', function () { scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+
+  /* Hide the floating WhatsApp button while the hero's own WhatsApp CTA is on screen, so it never covers content */
+  var floatBtn = $('.wa-float'), heroCta = $('.cta-row');
+  if (floatBtn && heroCta && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { floatBtn.classList.toggle('away', es[0].isIntersecting); }, { threshold: 0.6 }).observe(heroCta);
+  }
 
   /* Active nav (scroll-spy) */
   var links = $$('#menu a'), map = {};
