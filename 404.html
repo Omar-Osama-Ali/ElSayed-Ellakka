@@ -1,9 +1,32 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en" data-lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/ElSayed-Ellakka/">
-<title>Page not found | Elsayed Ellakka</title><meta name="robots" content="noindex">
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/styles.css"></head>
-<body><main id="main" style="min-height:100dvh;display:grid;place-items:center;padding:2rem;text-align:center">
-<div><p class="eyebrow" style="justify-content:center">Error 404</p><h1 style="font-size:clamp(2.2rem,6vw,4rem)">This page could not be found</h1>
-<p style="margin-inline:auto">The address may have changed or the page may no longer exist.</p>
-<p><a class="btn btn-primary" href="./">Return to the homepage</a></p></div></main></body></html>
+<title>404 | Elsayed Ellakka</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#142536">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/styles.css?v=20261129">
+</head>
+<body class="nf-page">
+<main class="wrap">
+<section class="nf" data-nf="en" lang="en" dir="ltr"><p class="eyebrow">Error 404</p><h1>This page could not be found</h1><p>The address may have changed or the page may no longer exist.</p><a class="btn btn-primary" href="">Return to the homepage</a></section>
+<section class="nf" data-nf="ar" lang="ar" dir="rtl" hidden><p class="eyebrow">خطأ 404</p><h1>تعذر العثور على هذه الصفحة</h1><p>ربما تغيّر العنوان أو لم تعد الصفحة موجودة.</p><a class="btn btn-primary" href="ar/">العودة إلى الصفحة الرئيسية</a></section>
+<section class="nf" data-nf="zh" lang="zh-Hans" dir="ltr" hidden><p class="eyebrow">错误 404</p><h1>找不到此页面</h1><p>该地址可能已更改，或页面已不存在。</p><a class="btn btn-primary" href="zh/">返回首页</a></section>
+<section class="nf" data-nf="ko" lang="ko" dir="ltr" hidden><p class="eyebrow">오류 404</p><h1>페이지를 찾을 수 없습니다</h1><p>주소가 변경되었거나 페이지가 더 이상 존재하지 않을 수 있습니다.</p><a class="btn btn-primary" href="ko/">홈페이지로 돌아가기</a></section>
+<section class="nf" data-nf="fr" lang="fr" dir="ltr" hidden><p class="eyebrow">Erreur 404</p><h1>Cette page est introuvable</h1><p>L'adresse a peut-être changé ou la page n'existe plus.</p><a class="btn btn-primary" href="fr/">Retour à l'accueil</a></section>
+<section class="nf" data-nf="ur" lang="ur" dir="rtl" hidden><p class="eyebrow">خرابی 404</p><h1>یہ صفحہ نہیں مل سکا</h1><p>ممکن ہے پتہ بدل گیا ہو یا صفحہ اب موجود نہ ہو۔</p><a class="btn btn-primary" href="ur/">ہوم پیج پر واپس جائیں</a></section>
+</main>
+<script>
+(function(){var L=['en','ar','zh','ko','fr','ur'],p=location.pathname.split('/'),c=null,i;
+for(i=0;i<p.length;i++)if(L.indexOf(p[i])>0){c=p[i];break}
+if(!c)try{var s=localStorage.getItem('ee-lang');if(L.indexOf(s)>0)c=s}catch(e){}
+if(!c)return;var n=document.querySelectorAll('[data-nf]');
+for(i=0;i<n.length;i++)n[i].hidden=n[i].getAttribute('data-nf')!==c;
+document.documentElement.setAttribute('data-lang',c)})();
+</script>
+</body>
+</html>

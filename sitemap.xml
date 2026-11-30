@@ -1,6 +1,237 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html</loc><lastmod>2026-11-27</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+  </url>
+  <url>
+    <loc>https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://omar-osama-ali.github.io/ElSayed-Ellakka/terms.html"/>
+  </url>
 </urlset>

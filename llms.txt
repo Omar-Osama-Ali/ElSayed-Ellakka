@@ -1,18 +1,14 @@
 # Elsayed Ellakka
 
-> Major General Engineer (Ret.) Elsayed Ellakka is an Egyptian aviation engineering professional and Senior International Business Development & Industrial Cooperation Consultant based in Cairo, Egypt.
+> Professional website of Major General Engineer (Ret.) Elsayed Ellakka, an Egyptian senior consultant in international business development, engineering and industrial cooperation, and logistics. Based in Cairo, Egypt.
 
-Website: https://omar-osama-ali.github.io/ElSayed-Ellakka/
+Available in six languages. English is the default.
 
-## Professional background
-- Previous positions: Senior Consultant to the Air Force Commander (International Cooperation for Armament); Senior Consultant to the Minister of Military Production; Chairman of Engineering Industries Company (F99).
-- Current activity: consulting for local and international companies in business development, engineering, logistics and commercial projects.
-- Periods for earlier positions are not published.
+- English: https://omar-osama-ali.github.io/ElSayed-Ellakka/
+- العربية (Arabic): https://omar-osama-ali.github.io/ElSayed-Ellakka/ar/
+- 中文 (Simplified Chinese): https://omar-osama-ali.github.io/ElSayed-Ellakka/zh/
+- 한국어 (Korean): https://omar-osama-ali.github.io/ElSayed-Ellakka/ko/
+- Français (French): https://omar-osama-ali.github.io/ElSayed-Ellakka/fr/
+- اردو (Urdu): https://omar-osama-ali.github.io/ElSayed-Ellakka/ur/
 
-## Advisory services
-International Business Development; Engineering & Industrial Consultancy; International Cooperation; Logistics & Infrastructure; Strategic & Project Advisory.
-
-## Contact
-- WhatsApp / phone: +20 100 146 5703
-- Email: elakka.seniorconsultant@gmail.com
-- LinkedIn: https://www.linkedin.com/in/sayed-elakka-4b165b25b/
+Notes: Dates and institutions that are not yet verified are marked "awaiting verification". Regions listed under International Engagement are areas of interest, not offices or completed projects.
